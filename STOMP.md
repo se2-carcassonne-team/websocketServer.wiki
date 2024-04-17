@@ -1,7 +1,3 @@
-Welcome to the websocketServer wiki!
-
-STOMP sources:
-
 STOMP protocol:
 
 [STOMP specification](https://stomp.github.io/stomp-specification-1.2.html)
