@@ -8,4 +8,5 @@ especially relevant chapter for the messages we are sending: [client frames](htt
 
 Spring framework docs:
 https://docs.spring.io/spring-framework/docs/4.3.x/spring-framework-reference/html/websocket.html#websocket-stomp
+
 https://docs.spring.io/spring-framework/reference/web/websocket/stomp.html
