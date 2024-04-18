@@ -1,4 +1,4 @@
-## UML Class Diagram regarding the database structure
+## Database Structure UML Class Diagram
 
 Note: this is a draft made in early development
 
